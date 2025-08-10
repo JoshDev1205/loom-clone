@@ -1,0 +1,6 @@
+{
+  "databaseURL": "https://Josh-Ospina-Tafur-s-workspace-0n8i4r.us-east-1.xata.sh/db/josh_snapcast",
+  "codegen": {
+    "output": "src/xata.ts"
+  }
+}
